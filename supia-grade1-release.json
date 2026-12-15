@@ -1,14 +1,15 @@
 {
   "product": "supia",
   "grade": 1,
-  "version": "1.13.2",
+  "version": "1.13.3",
   "notes": [
+    "도토리 상점에 딸기 꼭지 베레모 추가",
     "학년별 독립 업데이트와 서명 확인",
     "수피아 탐험대와 수피의 동행",
     "마을별 수학 조형물과 계절 풍경",
     "교사용 업데이트 센터"
   ],
-  "base": "1.13.1",
+  "base": "1.13.2",
   "format": "supia-delta-1",
-  "package": "supia-1-1.13.2.supia"
+  "package": "supia-1-1.13.3.supia"
 }
